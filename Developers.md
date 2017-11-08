@@ -28,14 +28,14 @@ There are a few maintainers for this repository but we do it for free so please 
 
 \<!-- Optional -->  
 \### Which Languages are needed the most?  
-\* 
-\* 
-\* 
+\*  
+\*  
+\*  
 
 \### Languages already completed:  
-\* 
-\* 
-\* 
+\*  
+\*  
+\*  
 
 \<!-- Credits are always appreciated -->  
 \### Will translators be mentioned within the app?  
@@ -45,13 +45,13 @@ There are a few maintainers for this repository but we do it for free so please 
 
 \***
 
-\## For XDA Translators ONLY
+\## For XDA Translators ONLY  
 Completed languages:  
 \<!-- Add your XDA username next to your language(s) -->  
-\* 
-\* 
-\* 
-\* 
+\*  
+\*  
+\*  
+\*  
 
 ***
 
