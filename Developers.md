@@ -3,7 +3,7 @@ One file = One app
 There are a few maintainers for this repository but we do it for free so please be patient to see your pull requests handled.
 
 # How to submit a new app
-1. Create a new file from the `new_apps` branch [HERE](https://github.com/Primokorn/XDA_Translators/new/new_apps). Provide the following information:
+1. Create a new file from the `new_apps` branch [HERE](https://github.com/Primokorn/XDA_Translations/new/new_apps). Provide the following information:
 2. Name of the file: **your_app.md**
 3. Use this template:  
 
