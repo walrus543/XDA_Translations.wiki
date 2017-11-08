@@ -43,6 +43,15 @@ There are a few maintainers for this repository but we do it for free so please 
 \<!-- Some developers offer redeem codes to thank translators and/or to help them to translate strings that are specific to PRO features. Please explain how to request one -->  
 \### Redeem code for translators (Yes/No):  
 
+\***
+
+\## For XDA Translators ONLY
+Completed languages:  
+\* 
+\* 
+\* 
+\* 
+
 ***
 
 # How to request a modification of an existing app
