@@ -47,6 +47,7 @@ There are a few maintainers for this repository but we do it for free so please 
 
 \## For XDA Translators ONLY
 Completed languages:  
+\<!-- Add your XDA username next to your language(s) -->  
 \* 
 \* 
 \* 
