@@ -1,4 +1,4 @@
-# Welcome to the XDA Translators wiki!
+# Welcome to the XDA Translations wiki!
 
 Please read the guidelines and the code of conduct before submitting your app or starting your translations. 
 
