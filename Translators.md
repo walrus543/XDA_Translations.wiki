@@ -3,9 +3,10 @@ Check the [new_apps](https://github.com/Primokorn/XDA_Translations/tree/new_apps
 ## When a translation is completed:  
 1. Open the app file
 2. Edit
-3. Add your language in the part dedicated to translators:
+3. Add your language in the part dedicated to XDA translators and add your *XDA username*:
 > \## For XDA Translators ONLY  
 > Completed languages:  
+> \<!-- Add your XDA username next to your language(s) --> 
 > \*  
 > \*  
 > \*  
