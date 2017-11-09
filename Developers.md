@@ -60,6 +60,9 @@ Completed languages:
 2. Edit
 3. Propose file change
 
+*** # Your app has received a major update with many strings to translate in a short period?
+Contact us and we will mention your request on our homepage.
+
 ***
 
 # Thank you for keeping in touch
